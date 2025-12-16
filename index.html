@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Tracking Demo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+        }
+        p {
+            color: #666;
+        }
+        .status {
+            margin-top: 1rem;
+            padding: 0.5rem;
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            border-radius: 4px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to the Tracking Demo</h1>
+        <p>This is a simple site to demonstrate CI/CD pipelines.</p>
+        <button id="trackBtn">Track Event</button>
+        <div id="status" class="status">Event Tracked! Check Console.</div>
+    </div>
+    <script src="tracking.js"></script>
+</body>
+</html>
